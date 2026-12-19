@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.4.1 — 2026-12-19
+- **Aritmética de relojes unificada:** aire inicial de P-2 fijado en `0,45 kg` en [02b-sistemas.md](docs/texto/02b-sistemas.md), [08b-herramientas.md](docs/texto/08b-herramientas.md) y `tools/relojes.py` (`0,45 / 0,09 = 5,0 h → 14:36` exactos); separada la fila `17:05` (cartucho en R-3 en referencia) de `17:06` (`H-4 en 4: sumidero` sin intervención).
+- **Guía de recorte (1 sesión de 3–4 h):** añadida en `00-presentacion.md` comprimiendo el Acto II y manteniendo C-7, P-2/R-3/V-12 y el orden de salida.
+- **Formato y usabilidad:** corregida la doble negrita rota en `05-acto-3.md` (`V-12`) y aclaradas las 8 casillas de `LIMEN-6 (Androide, batería)` en la Hoja de la cuadrilla.
+- Reconstruidos ambos PDF editoriales, los compendios de Foundry y `dist/mr-nadir.zip`.
+
 ## 2.4.0 — 2026-10-18
 - Revisión editorial de los capítulos, las 25 lecturas de escena y el guion.
 - PDF de revista: títulos unidos al contenido, nuevo flujo de columnas, figuras únicas y atlas único.

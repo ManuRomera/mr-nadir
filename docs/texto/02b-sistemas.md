@@ -152,7 +152,7 @@ R-3 está certificado para diez ocupantes y tiene trece. Le sobra oxígeno (unos
 
 P-2 tiene **dos cuentas independientes**: el aire de Quiroga e Ivo y la batería de la bomba.
 
-**Aire.** El filtro de emergencia tenía 0,46 kg de capacidad a las 09:36; dos personas consumen 0,09 kg/h. El compartimento es pequeño, así que el deterioro es más rápido que en R-3.
+**Aire.** El filtro de emergencia tenía 0,45 kg de capacidad a las 09:36; dos personas consumen 0,09 kg/h. El compartimento es pequeño, así que el deterioro es más rápido que en R-3.
 
 | Estado | Condición | Efecto |
 |---|---|---|

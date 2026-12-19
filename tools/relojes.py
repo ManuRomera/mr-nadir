@@ -33,7 +33,7 @@ def hora(s):
 class Estado:
     def __init__(self):
         self.r3_kg, self.r3_n, self.r3_dep = 6.0, 13, False   # depurador portátil activo
-        self.p2_kg, self.p2_n = 0.46, 2
+        self.p2_kg, self.p2_n = 0.45, 2
         self.p2_bat = 12.0                                   # UE de la batería propia de P-2
         self.bomba, self.fuente, self.auto = True, "p2", False
         self.ultima_atencion = T0

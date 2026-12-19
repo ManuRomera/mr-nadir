@@ -125,6 +125,8 @@ Duración prevista: **6–9 horas de mesa, idealmente dos sesiones**. El tiempo 
 
 Los actos III y IV se solapan: en cuanto el grupo tiene en la mano al menos dos de las piezas clave (R-3 vivo, P-2 habitado, la bomba protege el tramo, el bypass de Ivo), las escenas del Acto IV se activan aunque queden localizaciones por visitar. Una buena pausa entre sesiones cae al final del Acto II o justo después de estabilizar P-2.
 
+**Si solo tenéis una sesión (3–4 h):** arrancad con el mensaje de Mara y la lista ya preparada en el rover 1 (15 min), resolved el Acto II como un montaje breve con Salcedo y la primera costra (20 min) y entrad en C-7 a los 35 min de mesa. Centrad el Acto III en **C-0, P-2, R-3 y V-12** (dejando E-1 o la cría como amenaza directa), y reservad al menos 45 min para el **orden de salida y la firma**.
+
 ### Lo que hay que saber antes de arrancar
 
 - **Comienzo:** unos minutos antes de las 09:36, en mitad de una reparación en B-4. El temblor llega a las 09:36 y el mensaje de Mara a las 09:48.

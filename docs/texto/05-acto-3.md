@@ -412,7 +412,7 @@ Si se abre la compuerta pequeña, se pueden meter cartuchos **antes** de tener u
 
 **El lugar.** Galería de servicio seca entre el paso alto y el tramo de inspección de H-4. V-12 abierta; su actuador sin alimentación desde que se cortó la línea en EL-4.
 
-**Qué hace.** **Reduce el caudal entrante** desde la bolsa de salmuera hacia las líneas humanas. No vacía el agua que ya está ni repara J-17. Con V-12 cerrada, la bomba de P-2 deja de ser necesaria y H-4 baja una hora tras otra.
+**Qué hace.** Reduce el caudal entrante desde la bolsa de salmuera hacia las líneas humanas. No vacía el agua que ya está ni repara J-17. Con V-12 cerrada, la bomba de P-2 deja de ser necesaria y H-4 baja una hora tras otra.
 
 **Accesos.** A mano: por L-4, la cría y el paso alto (1 h 30 min–2 h 30 min desde C-0). A distancia: desde la consola de C-0 tras reparar la línea en EL-4.
 

@@ -31,7 +31,8 @@ Lo que ocurre si nadie interviene, y la referencia de una operación que salva a
 | 16:06 | H-4 en 2 | — |
 | 16:36 | R-3 Degradado; P-2 Crítico; H-4 en 3 | — |
 | 16:45 | — | E-1 igualada |
-| 17:05 | H-4 en 4: sumidero | Cartucho a R-3 |
+| 17:05 | — | Cartucho a R-3 |
+| 17:06 | H-4 en 4: sumidero | — |
 | 17:30–18:10 | H-4 en 5 (17:36) | Evacuación de R-3 en tres tandas |
 | 18:06 | H-4 en 6: cuenta atrás del sello | — |
 | 18:30–18:45 | — | Salen los dos rovers |
@@ -45,7 +46,7 @@ Imprímela. Rellena una fila cada vez que se cierra una tarea.
 
 | Hora | R-3: kg (ocupantes) | R-3: estado | P-2: aire kg | P-2: batería UE / fuente | Bomba (sí/no, desde) | H-4 | Banco C-0 UE | Rover 1 UE | Nota |
 |---|---|---|---|---|---|---|---|---|---|
-| 09:36 | 6,0 (13) | Estable | 0,46 | 12 / propia | sí | 1 | 48 | 90 | — |
+| 09:36 | 6,0 (13) | Estable | 0,45 | 12 / propia | sí | 1 | 48 | 90 | — |
 | | | | | | | | | | |
 | | | | | | | | | | |
 | | | | | | | | | | |
@@ -192,7 +193,7 @@ Para los jugadores. Cada uno tacha las casillas de su traje mientras va con moch
 | | □ □ □ □ □ □ □ □ □ □ □ □ | |
 | | □ □ □ □ □ □ □ □ □ □ □ □ | |
 | | □ □ □ □ □ □ □ □ □ □ □ □ | |
-| LIMEN-6 (Androide) | □ □ □ □ □ □ □ □ | |
+| LIMEN-6 (Androide, batería) | □ □ □ □ □ □ □ □ | |
 
 | Carga del rover (máx. 8 bultos) | Llevamos | Gastado |
 |---|---|---|
