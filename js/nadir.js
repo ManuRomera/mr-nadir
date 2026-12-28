@@ -229,17 +229,18 @@ export const ACC_JUGADOR = {
 
 /** Aplica en el estado del mundo lo que pide un usuario (lo ejecuta el Guardián activo). */
 async function aplicar(msg, userId) {
-  const e = leerEstado(), quien = game.users.get(userId)?.name ?? "Alguien";
+  const e = leerEstado(), quien = foundry.utils.escapeHTML(game.users.get(userId)?.name ?? "Alguien");
   let txt;
   if (msg.tipo === "accion") {
-    const a = ACC_JUGADOR[msg.k];
-    if (!a || (a.gasta && !(e.carga[a.gasta] > 0))) return;
+    const a = Object.hasOwn(ACC_JUGADOR, msg.k) ? ACC_JUGADOR[msg.k] : null;
+    // Un jugador solo anota lo que el Guardián le ha dejado ver.
+    if (!a || (!e.rev[a.rev] && !game.users.get(userId)?.isGM) || (a.gasta && !(e.carga[a.gasta] > 0))) return;
     if (a.gasta) e.carga[a.gasta] -= 1;
     const id = foundry.utils.randomID();
     e.ev = [...e.ev, { id, m: e.min, t: a.t, v: a.v ?? null, gasta: a.gasta ?? null }];
     txt = `<b>${quien}</b> ${a.txt} (${fmtHora(e.min)}). @NadirAnular[${id}]{Anular}`;
-  } else if (msg.tipo === "carga" && msg.k in CARGA) {
-    e.carga[msg.k] = Math.max(0, (e.carga[msg.k] ?? 0) + Math.sign(msg.d));
+  } else if (msg.tipo === "carga" && Object.hasOwn(CARGA, msg.k)) {
+    e.carga[msg.k] = Math.max(0, (e.carga[msg.k] ?? 0) + (Math.sign(msg.d) || 0));
   } else if (msg.tipo === "rover") {
     const d = Math.max(-45, Math.min(45, Number(msg.d) || 0));
     const id = foundry.utils.randomID();
@@ -254,7 +255,7 @@ async function aplicar(msg, userId) {
 export function pedir(msg) {
   if (game.user === game.users.activeGM) return aplicar(msg, game.user.id);
   if (!game.users.activeGM) return ui.notifications.warn("Nádir: no hay ningún Guardián conectado para anotar la acción.");
-  game.socket.emit(`module.${MOD}`, { ...msg, userId: game.user.id });
+  game.socket.emit(`module.${MOD}`, msg);
 }
 
 /** Quita del registro una acción anotada (botón «Anular» del chat). */
@@ -451,9 +452,10 @@ Hooks.once("init", () => {
 
 Hooks.once("ready", async () => {
   game.modules.get(MOD).api = { abrirPanel, abrirHudTodos, alarma, calcular, moverHora, revelar, pedir, ESTADO_INICIAL };
-  game.socket.on(`module.${MOD}`, (msg) => {
-    if (msg.tipo === "abrirHud") return Hooks.callAll("mrNadirAbrirHud");
-    if (game.user === game.users.activeGM) aplicar(msg, msg.userId);
+  // `remitente` lo pone el servidor de Foundry: no se puede falsificar desde el mensaje.
+  game.socket.on(`module.${MOD}`, (msg, remitente) => {
+    if (msg?.tipo === "abrirHud") return game.users.get(remitente)?.isGM ? Hooks.callAll("mrNadirAbrirHud") : undefined;
+    if (msg && game.user === game.users.activeGM) aplicar(msg, remitente);
   });
   if (!game.user.isGM) return;
   // Las macros de la aventura vienen con autor ficticio: el GM se las adjudica.
